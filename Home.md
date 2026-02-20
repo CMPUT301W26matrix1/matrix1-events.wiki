@@ -7,4 +7,4 @@ This is the central hub for documentation, design, and progress tracking for the
 * 🏆 Project Milestones
 * 🎨 UI Mockup Designs
 * 📐 Object-oriented Analysis (CRC Cards)
-* 🤝 Contributors
+* 🤝 [Contributors](https://github.com/CMPUT301W26matrix1/matrix1-events/wiki/Contributors)
