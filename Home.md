@@ -4,6 +4,7 @@ This is the central hub for documentation, design, and progress tracking for the
 
 ## 📘 Contents
 
+* 🏆 Project Milestones
 * 🎨 UI Mockup Designs
 * 📐 Object-oriented Analysis (CRC Cards)
 * 🤝 Contributors
