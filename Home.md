@@ -4,6 +4,6 @@ This is the central hub for documentation, design, and progress tracking for the
 
 ## 📘 Contents
 
-🎨 UI Mockup Designs
-📐 Object-oriented Analysis (CRC Cards)
-🤝 Contributors
+* 🎨 UI Mockup Designs
+* 📐 Object-oriented Analysis (CRC Cards)
+* 🤝 Contributors
