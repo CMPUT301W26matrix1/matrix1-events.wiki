@@ -5,6 +5,8 @@ This page has the initial UI design for the app as well as the storyboard sequen
 # User Flow
 
 # Organizer Flow
+<img width="1849" height="1183" alt="Screenshot 2026-02-21 164310" src="https://github.com/user-attachments/assets/03b6b26e-77c9-412f-b6b7-610cf071f2d4" />
+
 
 # Administrator Flow
 
