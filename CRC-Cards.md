@@ -5,9 +5,9 @@
 | Responsibilities | Collaborators |
 |------------------|---------------|
 | Be uniquely identified by device | UserDB |
-| Maintain user profile information | UserDB |
+| Maintain user profile information | Event  |
 | Maintain notification preferences | NotificationController |
-| Maintain history of registered events | Event |
+| Maintain history of registered events |       |
 
 ---
 
@@ -47,9 +47,9 @@
 | Responsibilities | Collaborators |
 |------------------|---------------|
 | Store user profile data | User |
-| Update user profile data | User |
-| Delete user profile data | User |
-| Retrieve user profile data | UserDBConnector |
+| Update user profile data | UserDBConnector |
+| Delete user profile data |     |
+| Retrieve user profile data |                |
 
 ---
 
@@ -68,12 +68,12 @@
 | Responsibilities | Collaborators |
 |------------------|---------------|
 | Join event waiting list | Event |
-| Leave event waiting list |       |
+| Leave event waiting list | LotteryController |
 | View list of available events |       |
 | Accept event invitation |       |
 | Decline event invitation |       |
 | View number of entrants on waiting list |       |
-| Be selected again if another entrant declines | LotteryController |
+| Be selected again if another entrant declines |                   |
 
 ---
 
@@ -83,11 +83,11 @@
 |------------------|---------------|
 | Store event details | Organizer |
 | Maintain waiting list of entrants | Entrant |
-| Maintain chosen entrants list | Entrant |
-| Maintain cancelled entrants list | Entrant |
-| Maintain enrolled entrants list | Entrant |
-| Enforce registration period | Organizer |
-| Display lottery guidelines | Organizer |
+| Maintain chosen entrants list |         |
+| Maintain cancelled entrants list |         |
+| Maintain enrolled entrants list |         |
+| Enforce registration period |           |
+| Display lottery guidelines |           |
 
 ---
 
@@ -96,8 +96,8 @@
 | Responsibilities | Collaborators |
 |------------------|---------------|
 | Display list of events | EventController |
-| Filter events by interests and availability | EventController |
-| Refresh event list | EventController |
+| Filter events by interests and availability |                 |
+| Refresh event list |                 |
 
 ---
 
@@ -106,9 +106,9 @@
 | Responsibilities | Collaborators |
 |------------------|---------------|
 | Display event details | EventController |
-| Allow entrant to join or leave waitlist | EventController |
-| Display waitlist count | Event |
-| Display lottery information | Event |
+| Allow entrant to join or leave waitlist | Event |
+| Display waitlist count |       |
+| Display lottery information |       |
 
 ---
 
