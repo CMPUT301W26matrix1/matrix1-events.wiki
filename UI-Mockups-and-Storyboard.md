@@ -9,4 +9,4 @@ This page has the initial UI design for the app as well as the storyboard sequen
 # Administrator Flow
 
 # Figma Flow Demo
-https://www.figma.com/design/R8JW5N6IMYNYLjgWr7eECp/301?m=auto&t=dsUdBQWdF809Lgvi-6
+[Figma Flow Demo](https://www.figma.com/design/R8JW5N6IMYNYLjgWr7eECp/301?node-id=7672-172&t=0cQtQgE6eXq7rcWm-1)
