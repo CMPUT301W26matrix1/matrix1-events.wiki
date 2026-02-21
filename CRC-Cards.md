@@ -36,9 +36,9 @@
 | Responsibilities | Collaborators |
 |------------------|---------------|
 | Create user profile | UserDB |
-| Update user profile | UserDB |
-| Delete user profile | UserDB |
-| Retrieve user information | UserDB |
+| Update user profile |        |
+| Delete user profile |        |
+| Retrieve user information |       |
 
 ---
 
@@ -68,11 +68,11 @@
 | Responsibilities | Collaborators |
 |------------------|---------------|
 | Join event waiting list | Event |
-| Leave event waiting list | Event |
-| View list of available events | Event |
-| Accept event invitation | Event |
-| Decline event invitation | Event |
-| View number of entrants on waiting list | Event |
+| Leave event waiting list |       |
+| View list of available events |       |
+| Accept event invitation |       |
+| Decline event invitation |       |
+| View number of entrants on waiting list |       |
 | Be selected again if another entrant declines | LotteryController |
 
 ---
