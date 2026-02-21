@@ -4,8 +4,6 @@ This page has the initial UI design for the app as well as the storyboard sequen
 
 # User Flow
 
-
 # Organizer Flow
-
 
 # Administrator Flow
