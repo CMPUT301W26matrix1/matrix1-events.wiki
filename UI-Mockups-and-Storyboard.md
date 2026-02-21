@@ -7,7 +7,8 @@ This page has the initial UI design for the app as well as the storyboard sequen
 # Organizer Flow
 
 # Administrator Flow
-<img width="1641" height="1306" alt="Screenshot 2026-02-21 165033" src="https://github.com/user-attachments/assets/369597ab-d959-41f1-85b8-bf7d83dee4d2" />
+<img width="1532" height="1201" alt="Screenshot 2026-02-21 165257" src="https://github.com/user-attachments/assets/7ae33171-55ff-43b0-97b5-7e68615b1a25" />
+
 
 
 # Figma Flow Demo
