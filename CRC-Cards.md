@@ -127,9 +127,9 @@
 | Responsibilities | Collaborators |
 |------------------|---------------|
 | Handle entrant event actions | Event |
-| Handle organizer event updates | Event |
+| Handle organizer event updates | EventListActivity |
 | Trigger lottery selection | LotteryController |
-| Update event activities | EventListActivity |
+| Update event activities |                   |
 
 ---
 
@@ -138,8 +138,8 @@
 | Responsibilities | Collaborators |
 |------------------|---------------|
 | Select specified number of entrants | Event |
-| Draw replacement entrant when invitation is declined | Event |
-| Ensure entrant can be reselected | Event |
+| Draw replacement entrant when invitation is declined |      |
+| Ensure entrant can be reselected |       |
 
 ---
 
