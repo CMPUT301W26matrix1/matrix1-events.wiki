@@ -150,17 +150,17 @@
 | Responsibilities | Collaborators |
 |------------------|---------------|
 | Create events | Event |
-| Set registration period | Event |
-| Enable or disable geolocation requirements | Event |
-| Limit number of entrants | Event |
-| Upload event posters | Event |
-| Update event posters | Event |
-| View waiting list | Event |
-| View chosen entrants | Event |
-| View cancelled entrants | Event |
-| View final enrolled entrants | Event |
-| Cancel entrants who did not sign up | Event |
-| Export enrolled entrants to CSV | Event |
+| Set registration period |       |
+| Enable or disable geolocation requirements |       |
+| Limit number of entrants |       |
+| Upload event posters |       |
+| Update event posters |       |
+| View waiting list |       |
+| View chosen entrants |       |
+| View cancelled entrants |       |
+| View final enrolled entrants |       |
+| Cancel entrants who did not sign up |       |
+| Export enrolled entrants to CSV |        |
 
 ---
 
@@ -169,10 +169,10 @@
 | Responsibilities | Collaborators |
 |------------------|---------------|
 | Display organizer’s events | EventController |
-| Display waiting list | EventController |
-| Display chosen entrants | EventController |
-| Display cancelled entrants | EventController |
-| Display enrolled entrants | EventController |
+| Display waiting list |                 |
+| Display chosen entrants |                |
+| Display cancelled entrants |                 |
+| Display enrolled entrants |                 |
 
 ---
 
@@ -181,9 +181,9 @@
 | Responsibilities | Collaborators |
 |------------------|---------------|
 | Notify entrants when chosen | User |
-| Notify entrants when not chosen | User |
-| Notify entrants when invitations are cancelled | User |
-| Respect notification opt-out settings | User |
+| Notify entrants when not chosen |      |
+| Notify entrants when invitations are cancelled |      |
+| Respect notification opt-out settings |      |
 
 ---
 
@@ -193,8 +193,8 @@
 |------------------|---------------|
 | Remove events | Event |
 | Remove user profiles | User |
-| Remove uploaded images | Event |
-| Browse events | Event |
-| Browse user profiles | User |
-| Review notification logs | NotificationController |
-| Remove organizers who violate policies | Organizer |
+| Remove uploaded images | NotificationController |
+| Browse events | Organizer |
+| Browse user profiles |      |
+| Review notification logs |                        |
+| Remove organizers who violate policies |           |
