@@ -25,7 +25,7 @@
 2. Code Base of Prototype
 3. Code Documentation
 4. Test Cases
-5. [Object-Oriented Design](https://github.com/CMPUT301W26matrix1/matrix1-events/wiki/CRC-Cards)
+5. Object-Oriented Design
 6. [Product Backlog](https://github.com/orgs/CMPUT301W26matrix1/projects/2)
 7. [UI Mockups and Storyboard Sequences](https://github.com/CMPUT301W26matrix1/matrix1-events/wiki/UI-Mockups-and-Storyboard)
 8. Sprint Planning and Reviews
