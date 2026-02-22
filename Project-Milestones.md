@@ -8,10 +8,26 @@
 
 ## 🏆 Milestone 2: Preparation
 
-* Status: ⌛️ In-progress
+* Status: ✅ Completed
 * Deadline: February 24, 2026
 * Deliverables:
-1. Product Backlog
-2. UI Mockups and Storyboard Sequences
-3. Object-Oriented Analysis
+1. [Product Backlog](https://github.com/orgs/CMPUT301W26matrix1/projects/2)
+2. [UI Mockups and Storyboard Sequences](https://github.com/CMPUT301W26matrix1/matrix1-events/wiki/UI-Mockups-and-Storyboard)
+3. [Object-Oriented Analysis](https://github.com/CMPUT301W26matrix1/matrix1-events/wiki/CRC-Cards)
 4. Tools
+
+## 🏆 Milestone 3: Half-Way
+
+* Status: ⌛️ In-progress
+* Deadline: March 13, 2026
+* Deliverables:
+1. Addressing Feedback
+2. Code Base of Prototype
+3. Code Documentation
+4. Test Cases
+5. [Object-Oriented Design](https://github.com/CMPUT301W26matrix1/matrix1-events/wiki/CRC-Cards)
+6. [Product Backlog](https://github.com/orgs/CMPUT301W26matrix1/projects/2)
+7. [UI Mockups and Storyboard Sequences](https://github.com/CMPUT301W26matrix1/matrix1-events/wiki/UI-Mockups-and-Storyboard)
+8. Sprint Planning and Reviews
+9. Demonstration
+10. Tools
