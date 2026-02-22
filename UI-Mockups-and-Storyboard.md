@@ -6,7 +6,7 @@ This page has the initial UI design for the app as well as the storyboard sequen
 <img alt="Screenshot 2026-02-21 224807" src="https://github.com/user-attachments/assets/4866f66f-5964-4e2f-95eb-a71ffe6fd2d6" />
  
 # User Flow
-<img alt="Screenshot 2026-02-21 202750" src="https://github.com/user-attachments/assets/306e5d0f-6caa-4fc3-a4f3-0aa330604dbe" />
+<img alt="Screenshot 2026-02-21 230227" src="https://github.com/user-attachments/assets/1ff6eaff-b21a-4a6f-8256-135ca37d37ec" />
 
 
 # Organizer Flow
