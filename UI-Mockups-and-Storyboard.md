@@ -3,7 +3,7 @@
 This page has the initial UI design for the app as well as the storyboard sequence showing how a user will navigate through each screen.
 
 # User Flow
-<img alt="Screenshot 2026-02-21 202616" src="https://github.com/user-attachments/assets/dbb8e551-4dbc-4ef7-b277-062f6e08cd79" />
+<img alt="Screenshot 2026-02-21 202750" src="https://github.com/user-attachments/assets/306e5d0f-6caa-4fc3-a4f3-0aa330604dbe" />
 
 
 # Organizer Flow
