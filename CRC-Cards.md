@@ -186,4 +186,14 @@
 | Respect notification opt-out settings |      |
 
 ---
+## Admin
 
+| Responsibilities | Collaborators |
+|------------------|---------------|
+| Remove events | Event |
+| Remove user profiles | User |
+| Remove uploaded images | NotificationController |
+| Browse events | Organizer |
+| Browse user profiles |      |
+| Review notification logs |                        |
+| Remove organizers who violate policies |           |
