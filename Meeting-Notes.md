@@ -2,8 +2,6 @@
 
 * [February 11, 2026](https://github.com/CMPUT301W26matrix1/matrix1-events/wiki/Meeting-Minutes:-Feb-11,-2026)
 
-* [February 11, 2026](https://github.com/CMPUT301W26matrix1/matrix1-events/wiki/Meeting-Minutes:-Feb-11,-2026)
-
 * [February 18, 2026](https://github.com/CMPUT301W26matrix1/matrix1-events/wiki/February-18,-2026)
 
 * [February 25, 2026](https://github.com/CMPUT301W26matrix1/matrix1-events/wiki/February-25,-2026)
