@@ -1,6 +1,6 @@
-- Date: Feb 25th, 2026
-- Time: 7:00 pm
-- Note Taker: Thet
+* **Date**: Feb 25th, 2026
+* **Time**: 7:00 pm
+* **Note Taker**: Thet
 
 ### Attendees
 - Taufeeq
