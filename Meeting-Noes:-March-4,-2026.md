@@ -10,21 +10,35 @@
 - Natasha
 - Mahi
 
+## March 4, 2026
+
+### Attendees
+- Member A
+- Member B
+- Member C
+- Member D
+- Member E
+- Member F
+
 ### Topics Discussed
-- Q/A about how interaction works between each related page
-- Implementation of entrant features
-- Event browsing and waiting list functionality
-- Firebase structure for storing event and user data
+- Q/A about data interaction 
+- Organizer event management features
+- System logic for selecting entrants
+- Notification system for selected entrants
 
 ### Work Completed
-- US 01.02.01 - Entrants can sign up and create a profile
-- US 01.02.03 - History of events registered for
-- US 01.01.01 - Entrants can join waiting list for events (progress)
-- US 01.01.02 - Entrants can leave waitlists for events
-- US 01.01.03 - Entrants can see list of events to signup form (progress)
-- US 01.05.04 - Entrants can view the number of entrants on the waiting list for an event
+- US 02.05.01 - Organizers can send notifications to chosen entrants
+- US 02.05.02 - System chooses a specified number of entrants for the event
+- US 02.05.03 - System draws a replacement entrant when invitation rejected (progress)
+- US 02.02.01 - Organizers can view the list of entrants on a waiting list
+- US 02.06.01 - Organizers can view list of chosen entrants invited to the event
+- US 02.06.03 - Organizers can view final list of entrants enrolled for an event
+- US 02.03.01 - Organizer can optionally limit number of entrants in waiting list
+- US 02.04.01 - Organizers can upload event posters for events
+- US 03.01.01 - Administrators can remove events
+- US 01.05.02 - As an entrant I want to be able to accept the invitation to register/sign up when chosen to participate in an event
 
 ### Decisions Made
-- Firebase Firestore will store entrant and event data
-- Waiting list logic will be implemented using Firebase collections
-- UI components will follow Android fragment architecture
+- Event selection process will be automated by the system
+- Organizers will manage entrants and notifications through the organizer interface
+- Poster uploads will be stored and retrieved using Firebase storage
