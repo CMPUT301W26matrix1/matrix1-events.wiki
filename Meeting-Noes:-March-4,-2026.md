@@ -10,16 +10,6 @@
 - Natasha
 - Mahi
 
-## March 4, 2026
-
-### Attendees
-- Member A
-- Member B
-- Member C
-- Member D
-- Member E
-- Member F
-
 ### Topics Discussed
 - Q/A about data interaction 
 - Organizer event management features
