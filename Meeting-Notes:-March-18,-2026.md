@@ -1,6 +1,6 @@
-Date: March 18, 2026
-Time: 7:00 pm
-Note Taker: Natasha
+**Date:** March 18, 2026  
+**Time:** 7:00 pm  
+**Note Taker:** Natasha
 
 **Attendees**
 * Taufeeq
