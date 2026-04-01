@@ -143,3 +143,21 @@
 | Validate access control for different features | AppController |
 
 ---
+## Class- AuthManager
+
+| Responsibilities | Collaborators |
+|------------------|---------------|
+| Identify user by device (US 01.07.01) | User |
+| Manage session state | AppController |
+| Authenticate and authorize users | RoleManager |
+
+---
+## Class- User Data Layer
+
+| Responsibilities | Collaborators |
+|------------------|---------------|
+| Store user profile data | User |
+| Retrieve user information | AppController |
+| Update user data | User |
+| Persist user history and preferences | Notification |
+---
