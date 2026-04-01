@@ -56,3 +56,17 @@
 | Remove inappropriate comments (US 03.10.01) | Comment |
 
 ---
+## Class- Event
+
+| Responsibilities | Collaborators |
+|------------------|---------------|
+| Store event details (name, date, location) | Organizer |
+| Maintain waiting list of entrants | Waitlist |
+| Maintain selected and enrolled entrants | LotterySystem |
+| Track registration period (US 02.01.04) | Organizer |
+| Store event poster and QR code (US 02.04.01) | QRCode |
+| Track event capacity (US 02.03.01) | Waitlist |
+| Store and enforce geolocation rules (US 02.02.03) | Organizer |
+| Provide event information to users | User |
+
+---
