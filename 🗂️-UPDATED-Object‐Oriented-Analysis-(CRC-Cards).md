@@ -70,3 +70,14 @@
 | Provide event information to users | User |
 
 ---
+## Class- Waitlist (Management)
+
+| Responsibilities | Collaborators |
+|------------------|---------------|
+| Add and remove entrants (US 01.01.01–01.01.02) | User |
+| Maintain list of entrants | Event |
+| Track entrant status (waiting, selected, cancelled) | LotterySystem |
+| Support filtering of entrants by status | Event |
+| Update entrant status during lottery process | LotterySystem |
+
+---
