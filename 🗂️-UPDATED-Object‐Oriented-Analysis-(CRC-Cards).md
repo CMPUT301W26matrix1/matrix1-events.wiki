@@ -1,4 +1,4 @@
-## Class- User
+## Class- User (ENTRANT)
 
 | Responsibilities | Collaborators |
 |------------------|---------------|
@@ -38,5 +38,21 @@
 | Send bulk notifications (US 02.07.01–02.07.03) | Notification |
 | Manage event comments (US 02.08.01–02.08.02) | Comment |
 | Assign co-organizer roles (US 02.09.01) | User |
+
+---
+## Class- Admin
+
+| Responsibilities | Collaborators |
+|------------------|---------------|
+| Remove events (US 03.01.01) | Event |
+| Remove users/profiles (US 03.02.01) | User |
+| Remove images (US 03.03.01) | Event |
+| Browse events (US 03.04.01) | Event |
+| Browse user profiles (US 03.05.01) | User |
+| Browse uploaded images (US 03.06.01) | Event |
+| Remove organizers (US 03.07.01) | User |
+| View notification logs (US 03.08.01) | Notification |
+| Act as user or organizer (US 03.09.01) | User |
+| Remove inappropriate comments (US 03.10.01) | Comment |
 
 ---
