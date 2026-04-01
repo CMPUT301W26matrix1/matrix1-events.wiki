@@ -152,7 +152,7 @@
 | Authenticate and authorize users | RoleManager |
 
 ---
-## Class- User Data Layer
+## Class- UserDB (user data layer)
 
 | Responsibilities | Collaborators |
 |------------------|---------------|
