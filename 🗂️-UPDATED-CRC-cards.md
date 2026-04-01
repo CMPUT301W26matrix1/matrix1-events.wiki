@@ -103,6 +103,15 @@
 | Notify users about event updates and invitations | Event |
 
 ---
+## Class- NotificationController
+
+| Responsibilities | Collaborators |
+|------------------|---------------|
+| Handle sending logic for notifications | Notification |
+| Route notifications to correct users/groups | Organizer |
+| Manage bulk notification actions | Event |
+
+---
 ## Class- Comment
 
 | Responsibilities | Collaborators |
@@ -121,6 +130,15 @@
 | Link QR codes to event details | Event |
 | Support QR code scanning for event access (US 01.06.01) | User |
 | Provide quick access to event registration | Event |
+
+---
+## Class- QRScanner
+
+| Responsibilities | Collaborators |
+|------------------|---------------|
+| Scan QR codes using device camera (US 01.06.01) | User |
+| Decode QR data into event ID | QRCode |
+| Redirect user to event details page | AppController |
 
 ---
 ## Class- AppController
@@ -169,5 +187,14 @@
 | Display entrant locations on a map (US 02.02.02) | Organizer |
 | Convert location data into map markers | Event |
 | Handle geolocation visualization | Waitlist |
+
+---
+## Class- ExportService (CSV)
+
+| Responsibilities | Collaborators |
+|------------------|---------------|
+| Export final enrolled entrants to CSV (US 02.06.05) | Organizer |
+| Format user data (name, email, phone, dates) | Event |
+| Generate downloadable/exportable file | Event |
 
 ---
