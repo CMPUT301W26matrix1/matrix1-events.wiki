@@ -160,4 +160,14 @@
 | Retrieve user information | AppController |
 | Update user data | User |
 | Persist user history and preferences | Notification |
+
+---
+## Class- MapService
+
+| Responsibilities | Collaborators |
+|------------------|---------------|
+| Display entrant locations on a map (US 02.02.02) | Organizer |
+| Convert location data into map markers | Event |
+| Handle geolocation visualization | Waitlist |
+
 ---
