@@ -81,3 +81,14 @@
 | Update entrant status during lottery process | LotterySystem |
 
 ---
+## Class- LotterySystem
+
+| Responsibilities | Collaborators |
+|------------------|---------------|
+| Randomly select entrants (US 02.05.02) | Waitlist |
+| Replace cancelled or declined entrants (US 02.05.03, 01.05.01) | Waitlist |
+| Ensure fair selection process | Event |
+| Update entrant status after selection | Waitlist |
+| Trigger notifications for results | Notification |
+
+---
