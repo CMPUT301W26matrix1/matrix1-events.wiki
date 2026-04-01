@@ -92,3 +92,12 @@
 | Trigger notifications for results | Notification |
 
 ---
+## Class- Notification
+
+| Responsibilities | Collaborators |
+|------------------|---------------|
+| Send win/lose notifications (US 01.04.01–01.04.02) | User |
+| Send bulk notifications (US 02.07.01–02.07.03) | Organizer |
+| Store notification logs (US 03.08.01) | Admin |
+| Manage user notification preferences (US 01.04.03) | User |
+| Notify users about event updates and invitations | Event |
