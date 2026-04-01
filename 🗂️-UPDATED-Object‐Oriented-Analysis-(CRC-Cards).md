@@ -101,3 +101,45 @@
 | Store notification logs (US 03.08.01) | Admin |
 | Manage user notification preferences (US 01.04.03) | User |
 | Notify users about event updates and invitations | Event |
+
+---
+## Class- Comment
+
+| Responsibilities | Collaborators |
+|------------------|---------------|
+| Add and view comments (US 01.08.01–01.08.02) | User |
+| Delete comments (US 02.08.01, 03.10.01) | Admin |
+| Associate comments with events | Event |
+| Store and manage comment data | Event |
+
+---
+## Class- QRCode
+
+| Responsibilities | Collaborators |
+|------------------|---------------|
+| Generate event QR codes (US 02.01.01) | Event |
+| Link QR codes to event details | Event |
+| Support QR code scanning for event access (US 01.06.01) | User |
+| Provide quick access to event registration | Event |
+
+---
+## Class- AppController
+
+| Responsibilities | Collaborators |
+|------------------|---------------|
+| Control application navigation flow | User |
+| Handle role-based UI routing (User / Organizer / Admin) | RoleManager |
+| Coordinate interactions between system components | Event |
+| Trigger notifications and updates across the app | Notification |
+
+---
+## Class- RoleManager
+
+| Responsibilities | Collaborators |
+|------------------|---------------|
+| Assign roles to users (User, Organizer, Admin) | User |
+| Support role switching functionality | AppController |
+| Enforce role-based permissions | User |
+| Validate access control for different features | AppController |
+
+---
