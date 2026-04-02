@@ -13,3 +13,5 @@
 * [March 18, 2026](https://github.com/CMPUT301W26matrix1/matrix1-events/wiki/Meeting-Notes:-March-18,-2026)
 
 * [March 25, 2026](https://github.com/CMPUT301W26matrix1/matrix1-events/wiki/Meeting-Notes:-March-25,-2026)
+
+* [April 1, 2026](https://github.com/CMPUT301W26matrix1/matrix1-events/wiki/Meeting-Notes:-April-1,-2026)
