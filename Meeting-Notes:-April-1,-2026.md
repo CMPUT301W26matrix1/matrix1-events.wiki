@@ -23,7 +23,6 @@ Completed most of the UI implementation across main features
 Integrated organizer functionalities with UI screens
 Improved navigation and user flow between pages
 Ensured backend features are properly reflected in the UI
-
 Decisions Made
 Focus on refining UI to better match expected design and demo standards
 Address feedback from demo to improve usability and consistency
