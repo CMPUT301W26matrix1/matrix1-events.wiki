@@ -1,8 +1,8 @@
-* Date: April 1st, 2026
-* Time: 7:00 pm
-* Note Taker: Natasha
+* * Date: April 1st, 2026
+* * Time: 7:00 pm
+* * Note Taker: Natasha
 
-* Attendees
+Attendees
 * Taufeeq
 * Ishan
 * Thet
