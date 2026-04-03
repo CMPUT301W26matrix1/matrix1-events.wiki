@@ -27,7 +27,7 @@
 4. Test Cases
 5. [Object-Oriented Design](https://github.com/CMPUT301W26matrix1/matrix1-events/wiki/Object%E2%80%90Oriented-Design)
 6. [Product Backlog](https://github.com/orgs/CMPUT301W26matrix1/projects/2)
-7. [UI Mockups and Storyboard Sequences](https://github.com/CMPUT301W26matrix1/matrix1-events/wiki/UI-Mockups-and-Storyboard)
+7. [UI Mockups and Storyboard Sequences](https://github.com/CMPUT301W26matrix1/matrix1-events/wiki/%F0%9F%8E%A8-UPDATED-UI-Mockups-and-Storyboard)
 8. Sprint Planning and Reviews
 9. Demonstration
 10. Tools
