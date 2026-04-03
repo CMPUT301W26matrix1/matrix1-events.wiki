@@ -17,4 +17,5 @@ This page has the initial UI design for the app as well as the storyboard sequen
 # App Design With Flow Arrow (ADMIN)
 <img alt="Screenshot 2026-04-02 at 21 05 03" src="https://github.com/user-attachments/assets/c9c70181-4add-4023-9c21-90777db89ccd" />
 
-https://www.figma.com/design/R8JW5N6IMYNYLjgWr7eECp/UI-Mockup?node-id=7672-173&t=3Uvf0PQE7ubMzQpL-1
+# Figma Flow Demo
+[Figma Flow Demo](https://www.figma.com/design/R8JW5N6IMYNYLjgWr7eECp/301?node-id=7672-172&t=0cQtQgE6eXq7rcWm-1)
